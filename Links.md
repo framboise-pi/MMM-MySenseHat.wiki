@@ -1,6 +1,9 @@
 * https://fontawesome.com/v4.7.0/icons/
 * https://htmlcolorcodes.com/
-
+* https://pythonhosted.org/sense-hat/api/
+* https://pi4j.com/1.2/index.html
+* https://trinket.io/sense-hat
+* https://htmlcolorcodes.com/
 
 # Java librairies used for sensehat
 as you can see in depedencies,
