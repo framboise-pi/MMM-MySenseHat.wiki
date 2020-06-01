@@ -6,7 +6,6 @@
 * https://htmlcolorcodes.com/
 * https://github.com/MichMich/MagicMirror/wiki/3rd-Party-Modules
 
-# Java librairies used for sensehat
-as you can see in depedencies,
+# dependencies (installed with <code>npm install</code> 
 https://github.com.cnpmjs.org/aonghusonia/sense-hat-led
 https://github.com/balena-io-playground/node-sense-hat
