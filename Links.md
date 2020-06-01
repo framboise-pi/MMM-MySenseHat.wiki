@@ -4,6 +4,7 @@
 * https://pi4j.com/1.2/index.html
 * https://trinket.io/sense-hat
 * https://htmlcolorcodes.com/
+* https://github.com/MichMich/MagicMirror/wiki/3rd-Party-Modules
 
 # Java librairies used for sensehat
 as you can see in depedencies,
