@@ -5,6 +5,7 @@
 * https://trinket.io/sense-hat
 * https://htmlcolorcodes.com/
 * https://github.com/MichMich/MagicMirror/wiki/3rd-Party-Modules
+* [pixilart.com](https://www.pixilart.com)
 
 # dependencies (installed with <code>npm install</code> 
 https://github.com.cnpmjs.org/aonghusonia/sense-hat-led
