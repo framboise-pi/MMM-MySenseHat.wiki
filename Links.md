@@ -7,6 +7,7 @@
 * https://github.com/MichMich/MagicMirror/wiki/3rd-Party-Modules
 * [pixilart.com](https://www.pixilart.com)
 
-# dependencies (will install with <code>npm install</code>)
-https://github.com.cnpmjs.org/aonghusonia/sense-hat-led
-https://github.com/balena-io-playground/node-sense-hat
+# dependencies
+_(will be installed automatically with <code>npm install</code>)_
+* https://github.com.cnpmjs.org/aonghusonia/sense-hat-led
+* https://github.com/balena-io-playground/node-sense-hat
