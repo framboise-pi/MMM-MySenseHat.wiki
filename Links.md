@@ -7,6 +7,7 @@
 * https://github.com/MichMich/MagicMirror/wiki/3rd-Party-Modules
 * [pixilart.com](https://www.pixilart.com)
 * https://github.com/vercel/update-check
+* https://systeminformation.io/
 
 # dependencies
 _(will be installed automatically with <code>npm install</code>)_
