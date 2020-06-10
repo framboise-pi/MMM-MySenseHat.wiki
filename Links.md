@@ -9,6 +9,7 @@
 * https://github.com/vercel/update-check
 * https://systeminformation.io/
 * https://www.npmjs.com/package/github-update-checker
+* https://github.com/elmer-t/sense-hat-clock
 
 # dependencies
 _(will be installed automatically with <code>npm install</code>)_
