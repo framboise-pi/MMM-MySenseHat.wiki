@@ -1,0 +1,1 @@
+* if you uploaded from 0.0.1 to 0.0.2, add new dependency with <code>npm install</code> inside module folder.
