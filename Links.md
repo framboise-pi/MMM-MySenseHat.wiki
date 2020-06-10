@@ -8,6 +8,7 @@
 * [pixilart.com](https://www.pixilart.com)
 * https://github.com/vercel/update-check
 * https://systeminformation.io/
+* https://www.npmjs.com/package/github-update-checker
 
 # dependencies
 _(will be installed automatically with <code>npm install</code>)_
