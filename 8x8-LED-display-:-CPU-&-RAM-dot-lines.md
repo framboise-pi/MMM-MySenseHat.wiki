@@ -4,3 +4,5 @@
 * So 100% cpu load will be full red, and <12% will show a very light red.
 * Same behaviour for ram usage and cpu usage.
 * cpu is red, ram is green
+<br>
+It uses dependency : [systeminformation](https://systeminformation.io/)
