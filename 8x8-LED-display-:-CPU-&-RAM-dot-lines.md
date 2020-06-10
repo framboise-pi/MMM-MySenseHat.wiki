@@ -5,4 +5,4 @@
 * Same behaviour for ram usage and cpu usage.
 * cpu is red, ram is green
 <br>
-It uses dependency : [systeminformation](https://systeminformation.io/)
+It uses dependency : <a href="https://systeminformation.io/" target="_blank">systeminformation</a>
