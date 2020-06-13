@@ -7,12 +7,14 @@
 * https://github.com/MichMich/MagicMirror/wiki/3rd-Party-Modules
 * [pixilart.com](https://www.pixilart.com)
 * https://github.com/vercel/update-check
-* https://systeminformation.io/
 * https://www.npmjs.com/package/github-update-checker
 * https://github.com/elmer-t/sense-hat-clock
-* https://www.npmjs.com/package/github-latest
+
 
 # dependencies
 _(will be installed automatically with <code>npm install</code>)_
 * https://github.com.cnpmjs.org/aonghusonia/sense-hat-led
 * https://github.com/balena-io-playground/node-sense-hat
+* https://www.npmjs.com/package/semver
+* https://www.npmjs.com/package/github-latest
+* https://systeminformation.io/
