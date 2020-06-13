@@ -1,7 +1,7 @@
 check your /home/pi/.pm2/log/
 <br>
 ## NODE COMPILING VERSION ERROR
-    Open terminal, in MMM-MySneseHat folder and type
+    Open terminal, in MMM-MySenseHat folder and type :
 <br><code> ./node_modules/.bin/electron-rebuild</code>
 <br>
 
