@@ -1,3 +1,10 @@
+check your /home/pi/.pm2/log/
+<br>
+## NODE COMPILING VERSION ERROR
+    Open terminal, in MMM-MySneseHat folder and type
+<br><code> ./node_modules/.bin/electron-rebuild</code>
+<br>
+
 ## dependency github-latest
 <br>
 As it is old, it calls to a too old version dependency : 'semver' - sementic version -.
