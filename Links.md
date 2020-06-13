@@ -10,6 +10,7 @@
 * https://systeminformation.io/
 * https://www.npmjs.com/package/github-update-checker
 * https://github.com/elmer-t/sense-hat-clock
+* https://www.npmjs.com/package/github-latest
 
 # dependencies
 _(will be installed automatically with <code>npm install</code>)_
