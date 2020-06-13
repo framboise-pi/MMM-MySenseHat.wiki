@@ -1,5 +1,8 @@
-* dependency github-latest
-As it is old, it requires an old version of 'semver' - sementic version -, so after 'npm install' you will be noticed of this vulnerability. We should then install a newer version of 'semver'. To do that : delete folder 'semver' from 'node_modules' within 'MMM-MySenseHat' folder. Edit 'package.json' from 'github-latest', under 'dependencies', on the line concerning 'semver' :  
+## dependency github-latest
+<br>
+As it is old, it calls to a too old version dependency : 'semver' - sementic version -.
+<br>
+After 'npm install' you will be noticed of this vulnerability. We should then install a newer version of 'semver'. To do that : delete folder 'semver' from 'node_modules' within 'MMM-MySenseHat' folder. Edit 'package.json' from 'github-latest', under 'dependencies', on the line concerning 'semver' :  
 <br>
  "dependencies": {
     "semver": "^7.0.0"
