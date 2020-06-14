@@ -18,3 +18,4 @@ _(will be installed automatically with <code>npm install</code>)_
 * https://www.npmjs.com/package/semver
 * https://www.npmjs.com/package/github-latest
 * https://systeminformation.io/
+* https://www.npmjs.com/package/compare-versions
