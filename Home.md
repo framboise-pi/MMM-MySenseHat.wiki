@@ -1,1 +1,5 @@
-* if you uploaded from 0.0.1 to 0.0.2, add new dependency with <code>npm install</code> inside module folder.
+# Upload
+<pre><span class="pl-c1">cd</span> MMM-MySenseHat
+git pull
+npm install
+<span class="pl-c1">cd</span> ..</pre>
